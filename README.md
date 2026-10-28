@@ -20,5 +20,15 @@ He adaptado el tamaño de los planetas, las lunas y las distancias orbitales bas
 * **Documentación oficial:** Referencia a la documentación de Three.js para la limpieza de memoria y uso del `Raycaster`.
 
 **5. Demostración en vídeo**
-El siguiente vídeo muestra la ejecución del proyecto en el navegador, demostrando la fluidez de las órbitas, el uso de la interfaz, la creación de planetas y lunas mediante clics, y el cambio interactivo a la vista subjetiva de la nave.
-* **Enlace al vídeo:** [Inserta aquí tu enlace de YouTube/Drive/Loom] *(Nota: El vídeo incluye autoría explícita de la tarea).*
+Los siguientes vídeos muestra la ejecución del proyecto en el navegador, demostrando la fluidez de las órbitas, el uso de la interfaz, la creación de planetas y lunas mediante clics, y el cambio interactivo a la vista subjetiva de la nave.
+
+Vídeo de la creación de planetas y lunas mediante clics:
+
+https://github.com/user-attachments/assets/9819c102-65a1-44f0-b2f0-4220bd545441
+
+
+Vídeo perspectiva de la nave y colocación de la nave: 
+
+https://github.com/user-attachments/assets/7eee4a21-9ab4-462d-aa4d-96ee53e68eec
+
+
